@@ -25,5 +25,8 @@ openapi.yaml
 filtered-openapi.yaml
 uv.lock
 
-# Generated banner artwork (large print binaries)
-/banners/
+# Generated banner artwork: keep press-ready deliverables, ignore intermediates
+/banners/cmyk/proof-preview/
+/banners/site/8k
+/banners/site/cmyk
+/banners/site/icc
